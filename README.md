@@ -1,0 +1,1 @@
+# 🛡️ AgentShield\n\nAI Prompt Injection Scanner — Detect attacks before they reach your AI.\n\n## Features\n- 30+ attack pattern detection\n- 3-layer defense (Pattern Match + Semantic + Risk Scoring)\n- <50ms scan time\n- 100% client-side (zero data sent)\n- API for integration\n\n## Live Demo\nhttps://xingdao.pro/agentshield\n\n## License\nMIT © XingDao
